@@ -1,0 +1,6 @@
+Model No.,Layers,Batch,LR,Activation,Optimizer,Epochs,Train Acc,Train Loss,Val Acc,Val Loss
+Model 28,[8],64,0.001,selu,adam,100,0.8174,0.4702,0.7726,0.6422
+Model 37,[8],64,0.001,selu,adam,150,0.8248,0.4535,0.7726,0.6648
+Model 34,[8],64,0.001,selu,nadam,100,0.8195,0.47,0.7712,0.6422
+Model 25,[8],64,0.001,tanh,adam,100,0.822,0.4731,0.7698,0.6294
+Model 29,[8],64,0.001,leaky_relu,adam,100,0.8199,0.4687,0.7698,0.633
